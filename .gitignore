@@ -1,0 +1,15 @@
+# Dados brutos: baixados de novo com coleta/coletar_atas_copom.py (JSON e PDFs grandes)
+dados/brutos/
+# Versões antigas e configurações locais
+_backup*/
+.claude/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# Parquet gerado a partir dos CSV
+*.parquet
+# Arquivos temporários do Excel/Office
+~$*
